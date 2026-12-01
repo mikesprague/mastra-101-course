@@ -47,7 +47,7 @@
     "@types/node": "26.6.11",
     "@typescript/native": "npm:typescript@7.0.2",
     "cross-env": "10.1.0",
-    "cz-git": "1.14.0",
+    "cz-git": "1.14.1",
     "mastra": "^1.40.2",
     "oxfmt": "0.80.0",
     "oxlint": "1.95.0",
